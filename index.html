@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2f6b4f">
+  <title>Gesundheitsplan App</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Private Vorschau</p>
+        <h1>Gesundheitsplan</h1>
+      </div>
+      <div class="sync-pill" aria-label="Speicherstatus">
+        <span class="dot"></span>
+        lokal gespeichert
+      </div>
+    </header>
+
+    <main>
+      <section class="view active" id="view-today" aria-labelledby="tab-today">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Heute</p>
+            <h2 id="today-title">Tagesplan</h2>
+          </div>
+          <button class="icon-button" id="prev-day" type="button" aria-label="Vorheriger Tag">&lsaquo;</button>
+          <button class="icon-button" id="next-day" type="button" aria-label="Naechster Tag">&rsaquo;</button>
+        </div>
+
+        <article class="today-card" id="today-card"></article>
+      </section>
+
+      <section class="view" id="view-week" aria-labelledby="tab-week">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Woche</p>
+            <h2>Nächste Tage</h2>
+          </div>
+        </div>
+        <div class="week-list" id="week-list"></div>
+      </section>
+
+      <section class="view" id="view-shopping" aria-labelledby="tab-shopping">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Einkauf</p>
+            <h2>Mittwoch-Liste</h2>
+          </div>
+          <button class="text-button" id="reset-shopping" type="button">Reset</button>
+        </div>
+        <div class="shopping-list" id="shopping-list"></div>
+      </section>
+
+      <section class="view" id="view-suggest" aria-labelledby="tab-suggest">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Vorschlag</p>
+            <h2>Plan flexibel anpassen</h2>
+          </div>
+        </div>
+
+        <form class="suggest-form" id="suggest-form">
+          <label for="wish-input">Was wollt ihr ändern oder eintragen?</label>
+          <div class="input-row">
+            <textarea id="wish-input" rows="4" placeholder="Zum Beispiel: Wir wollen heute Chicken Wings."></textarea>
+            <button class="mic-button" id="mic-button" type="button" aria-label="Spracheingabe starten">Mik</button>
+          </div>
+          <button class="primary-button" type="submit">Vorschlag prüfen</button>
+        </form>
+
+        <article class="result-card" id="suggest-result">
+          <p class="muted">Noch kein Vorschlag. Gib einen Wunsch ein, dann bewertet die App ihn nach euren Regeln.</p>
+        </article>
+
+        <div class="quick-prompts" aria-label="Beispiele">
+          <button type="button" data-prompt="Wir wollen heute Chicken Wings.">Chicken Wings</button>
+          <button type="button" data-prompt="Heute keine Lust zu kochen.">Keine Lust zu kochen</button>
+          <button type="button" data-prompt="Ich hatte gestern Pizza und Bier.">Pizza und Bier</button>
+          <button type="button" data-prompt="Sie ist morgen nicht da.">Sie nicht da</button>
+          <button type="button" data-prompt="Morgen bin ich im Büro.">Bürotag</button>
+        </div>
+
+        <section class="proposal-list-wrap">
+          <div class="section-head compact">
+            <div>
+              <p class="eyebrow">Merkliste</p>
+              <h2>Offene Vorschläge</h2>
+            </div>
+          </div>
+          <div class="proposal-list" id="proposal-list"></div>
+        </section>
+      </section>
+
+      <section class="view" id="view-info" aria-labelledby="tab-info">
+        <div class="section-head compact">
+          <div>
+            <p class="eyebrow">Wissen</p>
+            <h2>Regeln & Details</h2>
+          </div>
+        </div>
+        <div class="info-grid" id="info-grid"></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Hauptnavigation">
+      <button class="nav-button active" id="tab-today" type="button" data-view="today">
+        <span>Heute</span>
+      </button>
+      <button class="nav-button" id="tab-week" type="button" data-view="week">
+        <span>Woche</span>
+      </button>
+      <button class="nav-button" id="tab-shopping" type="button" data-view="shopping">
+        <span>Einkauf</span>
+      </button>
+      <button class="nav-button" id="tab-suggest" type="button" data-view="suggest">
+        <span>Vorschlag</span>
+      </button>
+      <button class="nav-button" id="tab-info" type="button" data-view="info">
+        <span>Infos</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="data.js?v=2026-05-12-9"></script>
+  <script src="app.js?v=2026-05-12-9"></script>
+</body>
+</html>
