@@ -140,8 +140,7 @@ textarea {
 .day-card,
 .category-card,
 .result-card,
-.suggest-form,
-.info-card {
+.suggest-form {
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.88);
@@ -518,29 +517,6 @@ textarea {
   font-weight: 800;
 }
 
-.info-grid {
-  display: grid;
-  gap: 12px;
-}
-
-.info-card {
-  padding: 16px;
-}
-
-.info-card h3 {
-  margin: 0 0 10px;
-  font-size: 1.18rem;
-}
-
-.info-card ul {
-  margin: 0;
-  padding-left: 20px;
-}
-
-.info-card li + li {
-  margin-top: 8px;
-}
-
 .bottom-nav {
   position: fixed;
   right: 0;
@@ -614,7 +590,4 @@ textarea {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .info-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }

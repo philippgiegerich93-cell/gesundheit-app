@@ -4,7 +4,6 @@
 const appData = window.APP_DATA || {};
 const plan = appData.plan || [];
 const shopping = appData.shopping || [];
-const infoSections = appData.infoSections || [];
 const participantOptions = appData.participantOptions || [
   { value: "together", label: "Gemeinsam" },
   { value: "er", label: "Er" },
@@ -42,7 +41,6 @@ const weekList = document.querySelector("#week-list");
 const shoppingList = document.querySelector("#shopping-list");
 const wishInput = document.querySelector("#wish-input");
 const resultCard = document.querySelector("#suggest-result");
-const infoGrid = document.querySelector("#info-grid");
 const proposalList = document.querySelector("#proposal-list");
 const memoryStorage = {};
 let currentSuggestion = null;
@@ -276,18 +274,6 @@ function renderShopping() {
       setShoppingState(next);
     });
   });
-}
-
-function renderInfo() {
-  infoGrid.innerHTML = infoSections.map((section) => `
-    <article class="info-card">
-      <p class="eyebrow">${section.eyebrow}</p>
-      <h3>${section.title}</h3>
-      <ul>
-        ${section.items.map((item) => `<li>${item}</li>`).join("")}
-      </ul>
-    </article>
-  `).join("");
 }
 
 function analyzeWish(text) {
@@ -664,5 +650,4 @@ function safeRender(name, renderFn, fallbackElement) {
 safeRender("Heute", renderToday, todayCard);
 safeRender("Woche", renderWeek, weekList);
 safeRender("Einkauf", renderShopping, shoppingList);
-safeRender("Infos", renderInfo, infoGrid);
 safeRender("Vorschläge", renderProposals, proposalList);
