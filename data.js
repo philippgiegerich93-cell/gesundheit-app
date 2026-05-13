@@ -1,5 +1,5 @@
 window.APP_DATA = {
-  currentVersion: "2026-05-12-9",
+  currentVersion: "2026-05-13-1",
   naming: {
     person1: "Er",
     person2: "Sie"
@@ -50,7 +50,7 @@ window.APP_DATA = {
     meals: {
       lunch: {
         label: "Mittag",
-        text: "Warmes Mittagessen im Seminar. Gemüse zuerst, klare Proteinquelle, Stärkeportion normal halten.",
+        text: "Tatsächlich: zwei Schnitzel.",
         defaultFor: "er"
       },
       snack: {
@@ -60,13 +60,13 @@ window.APP_DATA = {
       },
       dinner: {
         label: "Abend",
-        text: "Salat-/Gemüseplatte mit Hummus und Ei, Thunfisch oder Tofu.",
+        text: "Tatsächlich: Dorade mit Vanessa geteilt.",
         defaultFor: "together"
       }
     },
-    prep: "Für Do-So einkaufen. Lammkeule vorbereiten, Miso-Lachs-Zutaten mitnehmen.",
-    health: "Nach Seminar und Einkauf nur leicht essen, keine Kochshow.",
-    status: "geplant"
+    prep: "Für Do-So einkaufen. Nächste Mahlzeit eher gemüselastig und ballaststoffreich planen.",
+    health: "Proteinreich; Mittag eher schwer/fettig, Abend leichter Fisch. Beilagen/Pflanzen nicht erfasst.",
+    status: "erledigt"
   },
   {
     date: "2026-05-14",
